@@ -1,0 +1,141 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SISCAD_API</name>
+    </assembly>
+    <members>
+        <member name="T:SISCAD_API.Controllers.v1.SISADEAPIController">
+            <summary>
+            Endpoints para acesso aos dados de chamados
+            </summary>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.#ctor(SISCAD_API.Interface.ISisade,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Injeção de dependência
+            </summary>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaListaChamadosAbertos">
+            <summary>
+            Retorna todos os chamados em aberto
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaChamadoPkChamado(System.Int32)">
+            <summary>
+            Retorna o chamado usando o pkChamado
+            </summary>
+            <param name="pkChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaChamadoNrChamado(System.String)">
+            <summary>
+            Retorna o chamado usando o número do chamado
+            </summary>
+            <param name="nrChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaTipoChamadoPessoa(System.Int32)">
+            <summary>
+            Retorna os chamados na qual a pessoa possui acesso para visualizar
+            </summary>
+            <param name="pkPessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaTipoChamadoSetor(System.Int32)">
+            <summary>
+            Retorna os setores vinculados ao tipo de chamado
+            </summary>
+            <param name="pkTipoChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaTipoChamado">
+            <summary>
+            Retorna todos os tipos de chamado (Níveis)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaProvidencia(System.Int32)">
+            <summary>
+            Retorna a providência à partir do pkTramiteChamado
+            </summary>
+            <param name="FkTramiteChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.RetornaTramiteChamado(System.Int32)">
+            <summary>
+            Retorna o tramite do chamado à partir do pkChamado
+            </summary>
+            <param name="FkChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.CriarChamado(SISCAD_API.Model.ObjChamado)">
+            <summary>
+            Cria o chamado
+            </summary>
+            <param name="criarChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.AdicionarArquivo(System.Collections.Generic.List{SISCAD_API.Model.RequestArquivo})">
+            <summary>
+            Salva e vincula o arquivo ao chamado aberto
+            </summary>
+            <param name="requestArquivo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.CriarTramite(SISCAD_API.Model.ObjChamado)">
+            <summary>
+            Cria o tramite para o chamado
+            </summary>
+            <param name="objChamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.FecharChamado(SISCAD_API.Model.ObjChamado)">
+            <summary>
+            Fecha o chamado
+            </summary>
+            <param name="chamado"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.v1.SISADEAPIController.ReabrirChamado(SISCAD_API.Model.ObjChamado)">
+            <summary>
+            Reabre o chamado que foi fechado
+            </summary>
+            <param name="chamado"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SISCAD_API.Controllers.SISCADAPIController">
+            <summary>
+            Acesso aos dados de pessoa
+            </summary>
+        </member>
+        <member name="M:SISCAD_API.Controllers.SISCADAPIController.#ctor(SISCAD_API.Interface.IDados,Microsoft.Extensions.Configuration.IConfiguration,SISCAD_API.Interface.IDadosSetor,SISCAD_API.Interface.ISetoresEmgea)">
+            <summary>
+            Injeção de dependência
+            </summary>
+            <param name="iDados"></param>
+            <param name="configuration"></param>
+            <param name="dadosSetor"></param>
+            <param name="SetoresEmgea"></param>
+        </member>
+        <member name="M:SISCAD_API.Controllers.SISCADAPIController.RetornaPessoa(System.Int32)">
+            <summary>
+            Retorna a pessoa usando o pkPessoa
+            </summary>
+            <param name="pkPessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.SISCADAPIController.RetornarSetor(System.Int32)">
+            <summary>
+            Retorna o setor usando o pkSetor
+            </summary>
+            <param name="pkSetor"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SISCAD_API.Controllers.SISCADAPIController.RetornarSetores">
+            <summary>
+            Retorna todos os setores ativos 
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
